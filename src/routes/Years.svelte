@@ -345,4 +345,68 @@
         visit Calgary, downhill/nordic ski in Lake Louise.
     </Month>
 {/if}
+{#if selectedRingId === 27}
+    <Month month="January">
+        NYE in Toronto, first Threads oncall, Nepalese food, Palo Alto dinner party, eat lamb, 
+        design & print a book cover, Aria Symposium fanfic competition #2, watch sketch comedy solo, sketchfest, 
+        crafternoon, perform improv, PowerPoint night, fish & chips at Soused, 
+        get rocked surfing at Stinson.
+    </Month>
+    <Month month="February">
+        Attend an après-ski birthday, silly film festival, Del Water Gap, work hard.
+    </Month>
+    <Month month="March">
+        Perform improv & graduate from 401, work hard, W's Big Sur hot springs backpacking, 
+        Horse Girl art exhibition, GGP Olympics & volleyball, GGP DJ set, crafternoon in Alamo, 
+        10mi Point Reyes run + buffalo milk ice cream + Hog Island oysters, learn how to shuck an oyster.
+    </Month>
+    <Month month="April">
+        Turn 27 years old, host an oyster park hang birthday party for friends, 
+        Haum yoga, let go of a friendship, find a friendship, Alabama Hills desert trip, 
+        silly photos, connect four, brother's NYC play, SF library party, Karaoke, first Blood on the Clocktower.
+    </Month>
+    <Month month="May">
+        Utah trip, Capitol Reef NP, raw Kodiak pancakes, petrified wood, 
+        faint in Salt Lake City, 5/20 layoffs, Indonesia family trip, 
+        horseback riding, Komodo dragons, mask carving, hiking, efoiling, fly in first class, therapy.
+    </Month>
+    <Month month="June">
+        NYC Anchor Week, squeeze cheese, feel stressed, Katz's deli, Lost Coast Trail, almost get locked out of a car, 
+        perform improv for 501 graduation show, photorealism house show, 
+        trail run, do the twist, host movie nights.
+    </Month>
+    <Month month="July">
+        Birthday hike, buy Tartine pastries, improv park birthday, housewarming party, try & fail to organize improv for friends, 
+        World Cup watch party, GGP birthday, mothership birthday, visit Toronto, nephew's 3rd birthday, 
+        Todd Terje at 1015 Folsom, World Cup McDonald's feast, promoted to IC5.
+    </Month>
+    <Month month="August">
+        Host the Bean Party, get sick, attend a dinner party, find & move in a new roommate, 
+        revamp the kitchen w/ an island & under/over-cab lighting, 
+        the Progress w former manager, start woodworking, Canada themed going away party, sweep in Kahoot, lose in Cranium, 
+        host roommate's birthday party, Broadway house going away party.
+    </Month>
+    <Month month="September">
+        Repeat improv 501, woodworking dovetail bench & walnut cabinet, Tennessee Trip to support Baby Barkley, 
+        meet Lazarus Lake, coin 'little kitty', see small doors in Atlanta, birthday Soused, silly film festival, 
+        first Portola, see Soulwax, first Despacio, good first date, Castro truffles, Chopin at talent show.
+    </Month>
+    <Month month="October">
+        Paint night for dining room wall, welcome a friend to SF from Seattle at casements, perform improv, parents visit SF, 
+        host family & friends for Canadian Thanksgiving, make a tourtière, Chopin at 2nd talent show, 
+        make a eucalyptus crown, surrealist ball, host a Halloween party, try at Halloween for the first time, 
+        make a beautiful cardboard shrimp and hand out Costco shrimp at Mission Danceoween.
+    </Month>
+    <Month month="November">
+        Work hard, try HIIT class, chicken chase, attend the inaugural Pickle Ball, clothing sale, 
+        make crepes, birthday prom party, prompose, fulfill 2025's new year's resolution, 
+        listen to Superfan, find I like both pancakes & waffles, four friendsgivings.
+    </Month>
+    <Month month="December">
+        Eat Turkey from Utah, make pirozhki, Alchemy Springs, edible candles, 
+        holiday parties, Italian Alps Christmas party, German advent party, friend's going away party,
+        Zeitgeist, transport 10ft planks of Black Walnut from Berkeley to SF on public transit, 
+        Toronto for Christmas, perform at Holidaze improv, make Peking duck.
+    </Month>
+{/if}
 </div>

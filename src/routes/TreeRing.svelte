@@ -12,7 +12,7 @@
         strokeWidth
     } = $props();
 
-    let ringHoverStrokeWidth = 6.0;
+    let ringHoverStrokeWidth = 3.0;
     let ringHoverOpacity = 0.2;
 </script>
 
