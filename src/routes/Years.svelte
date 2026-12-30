@@ -347,10 +347,9 @@
 {/if}
 {#if selectedRingId === 27}
     <Month month="January">
-        Celebrate NYE in Toronto, take my first oncall shift on the new team, eat Nepalese food, dine in Palo Alto, eat lamb, 
-        design & print a book cover, host the second Aria Symposium fanfic competition, watch sketch comedy solo, go to Sketchfest, 
-        craft at crafternoon, perform improv, learn at PowerPoint night, eat fish & chips at Soused, 
-        get rocked surfing at Stinson Beach.
+        Celebrate NYE in Toronto, eat Nepalese food, design & print a book cover, host the second Aria Symposium fanfic competition, 
+        watch sketch comedy solo, go to Sketchfest, take my first Threads oncall shift, craft at crafternoon, perform improv, 
+        learn at PowerPoint night, eat fish & chips at Soused, eat lamb in Palo Alto, get rocked surfing at Stinson Beach.
     </Month>
     <Month month="February">
         Attend an après-ski birthday, watch a silly film festival, see Del Water Gap at Masonic, work hard.
